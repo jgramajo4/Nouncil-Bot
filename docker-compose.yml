@@ -1,0 +1,12 @@
+services:
+  nouncil-bot:
+    build: .
+    container_name: nouncil-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - nouncil-data:/app/data
+
+volumes:
+  nouncil-data:
