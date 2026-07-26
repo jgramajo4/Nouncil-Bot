@@ -64,6 +64,6 @@ wallet address, attestation/grant timestamps, and removal history.
 
 ## Contributing
 
-MIT licensed — PRs and forks welcome. If you pick this up, the main things
+GPL-3.0 licensed — PRs and forks welcome. If you pick this up, the main things
 to know are in `src/index.js` (onboarding flow) and `src/cron.js`
 (participation enforcement); both are intentionally small and dependency-light.
