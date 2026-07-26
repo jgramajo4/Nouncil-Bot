@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Discord bot for Nouncil onboarding and participation-based role management",
   "main": "src/index.js",
+  "license": "GPL-3.0-or-later",
   "type": "module",
   "scripts": {
     "start": "node src/index.js",
